@@ -1,0 +1,167 @@
+[gd_scene load_steps=15 format=2]
+
+[ext_resource path="res://Nodos/Main/Main.gd" type="Script" id=1]
+[ext_resource path="res://Nodos/Escenarios/Jugador.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Nodos/HUB/HUB.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Nodos/Escenarios/Creeps.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Musica/gameover.wav" type="AudioStream" id=5]
+[ext_resource path="res://Musica/House In a Forest Loop.ogg" type="AudioStream" id=6]
+[ext_resource path="res://Imagenes/Layers/layer02_Trees.png" type="Texture" id=8]
+[ext_resource path="res://Imagenes/Layers/layer04_Hills_2.png" type="Texture" id=9]
+[ext_resource path="res://Imagenes/Layers/layer07_Sky.png" type="Texture" id=10]
+[ext_resource path="res://Imagenes/Layers/layer03_Hills_1.png" type="Texture" id=11]
+[ext_resource path="res://Imagenes/Layers/layer05_Clouds.png" type="Texture" id=12]
+[ext_resource path="res://Imagenes/Layers/layer06_Rocks.png" type="Texture" id=13]
+[ext_resource path="res://Imagenes/Layers/layer01_Ground.png" type="Texture" id=14]
+
+[sub_resource type="Curve2D" id=1]
+_data = {
+"points": PoolVector2Array( 0, 0, 0, 0, -28.5295, -79.7555, 0, 0, 0, 0, 3903.03, -25.8164, 0, 0, 0, 0, 3855.08, 2161.71, 0, 0, 0, 0, -34.5228, 2167.71, 0, 0, 0, 0, -28.5295, -79.7555 )
+}
+
+[node name="Main" type="Node2D"]
+script = ExtResource( 1 )
+Malos = ExtResource( 4 )
+
+[node name="Control_Background" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Background_1" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="Fondo_1" type="ParallaxLayer" parent="Control_Background/Background_1"]
+motion_mirroring = Vector2( 4800, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_1/Fondo_1"]
+position = Vector2( 2347.77, 1072.18 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 10 )
+
+[node name="Background_2" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="Fondo_2" type="ParallaxLayer" parent="Control_Background/Background_2"]
+motion_mirroring = Vector2( 4800, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_2/Fondo_2"]
+position = Vector2( 2367.89, 1271.8 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 13 )
+
+[node name="Background_3" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="Fondo_3" type="ParallaxLayer" parent="Control_Background/Background_3"]
+motion_mirroring = Vector2( 4800, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_3/Fondo_3"]
+position = Vector2( 3790, 1498.51 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 12 )
+
+[node name="Background_4" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="Fondo_4" type="ParallaxLayer" parent="Control_Background/Background_4"]
+motion_mirroring = Vector2( 4800, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_4/Fondo_4"]
+position = Vector2( 936.704, 1639.94 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 9 )
+
+[node name="Background_5" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="Fondo_5" type="ParallaxLayer" parent="Control_Background/Background_5"]
+motion_mirroring = Vector2( 4800, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_5/Fondo_5"]
+position = Vector2( 2298.8, 1454.71 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 11 )
+
+[node name="Background_6" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="Fondo_6" type="ParallaxLayer" parent="Control_Background/Background_6"]
+visible = false
+motion_mirroring = Vector2( 4800, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_6/Fondo_6"]
+position = Vector2( 1589.41, 1670.22 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 8 )
+
+[node name="Background_7" type="ParallaxBackground" parent="Control_Background"]
+
+[node name="Fondo_7" type="ParallaxLayer" parent="Control_Background/Background_7"]
+motion_mirroring = Vector2( 4800, 0 )
+
+[node name="Sprite" type="Sprite" parent="Control_Background/Background_7/Fondo_7"]
+position = Vector2( 2344.19, 1008.56 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 14 )
+
+[node name="Jugador" parent="." instance=ExtResource( 2 )]
+position = Vector2( 2.06699, -37.352 )
+Speed = 380
+
+[node name="HUB" parent="." instance=ExtResource( 3 )]
+
+[node name="Control_Posicion" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Position2D" type="Position2D" parent="Control_Posicion"]
+position = Vector2( 1920, 1080 )
+
+[node name="Control_Timer" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Timer_Malos" type="Timer" parent="Control_Timer"]
+wait_time = 0.5
+
+[node name="Timer_Score" type="Timer" parent="Control_Timer"]
+
+[node name="Timer_Start" type="Timer" parent="Control_Timer"]
+wait_time = 2.0
+one_shot = true
+
+[node name="Control_Perimetro" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Path2D" type="Path2D" parent="Control_Perimetro"]
+curve = SubResource( 1 )
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Control_Perimetro/Path2D"]
+position = Vector2( -28.5295, -79.7555 )
+rotation = 0.0137176
+
+[node name="Control_Musica" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Audio_Juego" type="AudioStreamPlayer" parent="Control_Musica"]
+stream = ExtResource( 6 )
+
+[node name="Audio_Game_Over" type="AudioStreamPlayer" parent="Control_Musica"]
+stream = ExtResource( 5 )
+
+[connection signal="Golpe" from="Jugador" to="." method="_on_Jugador_Golpe"]
+[connection signal="start_game" from="HUB" to="." method="_on_HUB_start_game"]
+[connection signal="timeout" from="Control_Timer/Timer_Malos" to="." method="_on_Timer_Malos_timeout"]
+[connection signal="timeout" from="Control_Timer/Timer_Score" to="." method="_on_Timer_Score_timeout"]
+[connection signal="timeout" from="Control_Timer/Timer_Start" to="." method="_on_Timer_Start_timeout"]

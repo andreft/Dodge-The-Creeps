@@ -1,0 +1,34 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/LAS-AVENTURAS-DEL-PEJELAGARTO-2-4-2025.png-76acf57121710a32badc54ceef14481a.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://Imagenes/IU_Main/LAS-AVENTURAS-DEL-PEJELAGARTO-2-4-2025.png"
+dest_files=[ "res://.import/LAS-AVENTURAS-DEL-PEJELAGARTO-2-4-2025.png-76acf57121710a32badc54ceef14481a.stex" ]
+
+[params]
+
+compress/mode=0
+compress/lossy_quality=0.7
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=0
+flags/filter=true
+flags/mipmaps=false
+flags/anisotropic=false
+flags/srgb=2
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+stream=false
+size_limit=0
+detect_3d=true
+svg/scale=1.0
